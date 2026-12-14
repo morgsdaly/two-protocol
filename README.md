@@ -2,7 +2,7 @@
 
 Two Protocol explores secure messaging between exactly two devices. Their users verify the devices in person. After pairing, the devices can exchange encrypted texts without being online at the same time.
 
-**Early design research.** No cryptographic implementation has been selected or audited for Two. This project contains no working messenger. Use fictional examples only.
+**Early design research.** No cryptographic implementation has been selected or audited for this protocol. This project contains no working messenger. Use fictional examples only.
 
 ## One message, two devices
 
