@@ -2,13 +2,16 @@
 
 These fictional cases describe desired behaviour and unresolved questions. They are not test results.
 
-## A key update expires before a text
+## Someone takes a pairing secret
 
-- Day 1. Device B is offline. Device A queues a key update.
-- Day 30. A sends a text that depends on the update.
-- Day 32. B reconnects. The relay has expired the update. The text is still within its delivery window.
+- Day 1. The relay's host copies an encrypted text before the relay deletes it.
+- Day 90. Someone takes the pairing secret from device B.
 
-What information does B need to read the text safely? If the protocol cannot recover, how should each device explain the outcome without silently weakening protection or reporting false delivery?
+They can read the day 1 text, and read or forge new ones until the devices pair again. Which realistic attackers gain more from this than from the history already saved on B? What is the simplest change that would limit it?
+
+## Someone photographs the QR code
+
+C photographs A's QR code and replies before B does. A accepts C's reply, but B's screen shows a different code. The expected outcome is that both people decline. What happens if only one of them compares the codes carefully?
 
 ## The acknowledgement is lost
 
